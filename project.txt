@@ -1,1 +1,2 @@
 Git remote repository colab example. 
+Changes made by collaborator
